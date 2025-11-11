@@ -1,0 +1,14 @@
+C:\Users\kevin\Desktop\TOP MASS\Cuatrimestre 2\Desarrollo de Sistemas Orientado a Objetos\SEGUNDA PARTE DOO\Sistema Bancario\bin\Debug\net8.0\Sistema Bancario.exe
+C:\Users\kevin\Desktop\TOP MASS\Cuatrimestre 2\Desarrollo de Sistemas Orientado a Objetos\SEGUNDA PARTE DOO\Sistema Bancario\bin\Debug\net8.0\Sistema Bancario.deps.json
+C:\Users\kevin\Desktop\TOP MASS\Cuatrimestre 2\Desarrollo de Sistemas Orientado a Objetos\SEGUNDA PARTE DOO\Sistema Bancario\bin\Debug\net8.0\Sistema Bancario.runtimeconfig.json
+C:\Users\kevin\Desktop\TOP MASS\Cuatrimestre 2\Desarrollo de Sistemas Orientado a Objetos\SEGUNDA PARTE DOO\Sistema Bancario\bin\Debug\net8.0\Sistema Bancario.dll
+C:\Users\kevin\Desktop\TOP MASS\Cuatrimestre 2\Desarrollo de Sistemas Orientado a Objetos\SEGUNDA PARTE DOO\Sistema Bancario\bin\Debug\net8.0\Sistema Bancario.pdb
+C:\Users\kevin\Desktop\TOP MASS\Cuatrimestre 2\Desarrollo de Sistemas Orientado a Objetos\SEGUNDA PARTE DOO\Sistema Bancario\obj\Debug\net8.0\Sistema Bancario.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kevin\Desktop\TOP MASS\Cuatrimestre 2\Desarrollo de Sistemas Orientado a Objetos\SEGUNDA PARTE DOO\Sistema Bancario\obj\Debug\net8.0\Sistema Bancario.AssemblyInfoInputs.cache
+C:\Users\kevin\Desktop\TOP MASS\Cuatrimestre 2\Desarrollo de Sistemas Orientado a Objetos\SEGUNDA PARTE DOO\Sistema Bancario\obj\Debug\net8.0\Sistema Bancario.AssemblyInfo.cs
+C:\Users\kevin\Desktop\TOP MASS\Cuatrimestre 2\Desarrollo de Sistemas Orientado a Objetos\SEGUNDA PARTE DOO\Sistema Bancario\obj\Debug\net8.0\Sistema Bancario.csproj.CoreCompileInputs.cache
+C:\Users\kevin\Desktop\TOP MASS\Cuatrimestre 2\Desarrollo de Sistemas Orientado a Objetos\SEGUNDA PARTE DOO\Sistema Bancario\obj\Debug\net8.0\Sistema Bancario.dll
+C:\Users\kevin\Desktop\TOP MASS\Cuatrimestre 2\Desarrollo de Sistemas Orientado a Objetos\SEGUNDA PARTE DOO\Sistema Bancario\obj\Debug\net8.0\refint\Sistema Bancario.dll
+C:\Users\kevin\Desktop\TOP MASS\Cuatrimestre 2\Desarrollo de Sistemas Orientado a Objetos\SEGUNDA PARTE DOO\Sistema Bancario\obj\Debug\net8.0\Sistema Bancario.pdb
+C:\Users\kevin\Desktop\TOP MASS\Cuatrimestre 2\Desarrollo de Sistemas Orientado a Objetos\SEGUNDA PARTE DOO\Sistema Bancario\obj\Debug\net8.0\Sistema Bancario.genruntimeconfig.cache
+C:\Users\kevin\Desktop\TOP MASS\Cuatrimestre 2\Desarrollo de Sistemas Orientado a Objetos\SEGUNDA PARTE DOO\Sistema Bancario\obj\Debug\net8.0\ref\Sistema Bancario.dll
